@@ -4,7 +4,7 @@ import dash
 from dash import dcc, html, callback
 from dash.dependencies import Input, Output
 
-
+app = dash.Dash(__name__)
 
 continent_map = { "Asia": {"lat": 34.0479, "lon": 100.6197, "zoom": 2}, 
                  "Europe": {"lat": 54.5260, "lon": 15.2551, "zoom": 3}, 
@@ -421,3 +421,4 @@ def update_map(continent, metric):
 
 if __name__ == '__main__':
     app.run(debug=True)
+
